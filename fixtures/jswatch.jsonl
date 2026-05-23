@@ -1,0 +1,1 @@
+{"tool":"jswatch","input":"https://admin.example.com/app.js","source":"https://admin.example.com/app.js","type":"secret","value":"AKIA***","normalized_value":"AKIA***","severity":"high","tags":["api"],"snippet":"","line":10,"timestamp":"2026-01-01T12:00:00Z","error":""}

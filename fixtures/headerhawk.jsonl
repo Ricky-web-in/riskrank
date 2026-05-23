@@ -1,0 +1,1 @@
+{"tool":"headerhawk","input":"https://admin.example.com","url":"https://admin.example.com","final_url":"https://admin.example.com/","status_code":200,"headers":{},"findings":[{"id":"csp-missing","severity":"high","check":"csp","title":"Content-Security-Policy missing","detail":""}],"summary":{"high":1},"response_time_ms":100,"timestamp":"2026-01-01T12:00:00Z","error":""}

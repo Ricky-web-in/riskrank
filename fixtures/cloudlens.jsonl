@@ -1,0 +1,1 @@
+{"tool":"cloudlens","input":"https://admin.example.com","target":"admin.example.com","url":"https://admin.example.com","provider":"aws_cloudfront","confidence":0.85,"signals":["header:via"],"http":{"checked":true,"status_code":200,"headers":{},"body_indicators":["aws"]},"findings":[],"timestamp":"2026-01-01T12:00:00Z","error":""}

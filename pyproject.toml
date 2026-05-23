@@ -1,0 +1,27 @@
+[project]
+name = "riskrank"
+version = "0.1.0"
+description = "Score and prioritize recon assets from ReconForge JSONL tool outputs"
+readme = "README.md"
+authors = [
+    { name = "Ricky-web-in", email = "rickybouy21@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.13.4",
+    "rich>=15.0.0",
+    "typer>=0.25.1",
+]
+
+[project.scripts]
+riskrank = "riskrank:main"
+
+[build-system]
+requires = ["uv_build>=0.11.11,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.13",
+]

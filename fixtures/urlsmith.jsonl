@@ -1,0 +1,1 @@
+{"tool":"urlsmith","input":"https://admin.example.com/login?next=/dash","url":"https://admin.example.com/login?next=%2Fdash","scheme":"https","host":"admin.example.com","path":"/login","params":["next"],"param_count":1,"shape":"https://admin.example.com/login?next=","tags":["login","admin","parameterized"],"duplicate":false,"timestamp":"2026-01-01T12:00:00Z","error":""}

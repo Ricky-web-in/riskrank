@@ -1,0 +1,1 @@
+{"hostname":"api.admin.example.com","records":[{"type":"A","value":"93.184.216.34"},{"type":"TXT","value":"v=spf1"}],"resolved":true}

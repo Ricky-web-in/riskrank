@@ -1,0 +1,6 @@
+{"tool":"webprobe","url":"https://admin.example.com","final_url":"https://admin.example.com","status_code":200,"title":"Admin Login","server":"nginx"}
+{"tool":"urlsmith","url":"https://admin.example.com/admin","host":"admin.example.com","path":"/admin","tags":["admin"],"params":[],"param_count":0}
+{"tool":"headerhawk","url":"https://admin.example.com","findings":[{"severity":"medium","id":"missing_csp"},{"severity":"high","id":"cors_wildcard_credentials"}]}
+{"tool":"apilens","url":"https://api.example.com/openapi.json","base_url":"https://api.example.com","api_type":"openapi","metadata":{"path_count":42},"paths":[{"path":"/api/v1/users","methods":["GET","POST"],"auth_required_hint":true}]}
+{"tool":"cloudlens","target":"bucket.s3.amazonaws.com","url":"https://bucket.s3.amazonaws.com","provider":"aws_s3","http":{"checked":true,"body_indicators":["s3_access_denied"]}}
+{"tool":"jswatch","source":"https://example.com/app.js","type":"secret_like","normalized_value":"ghp_****abcd","tags":["secret_like"]}

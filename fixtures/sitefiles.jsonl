@@ -1,0 +1,1 @@
+{"tool":"sitefiles","input":"https://admin.example.com","base_url":"https://admin.example.com","file_url":"https://admin.example.com/robots.txt","file_type":"robots","status_code":200,"content_type":"text/plain","items":[{"path":"/admin"},{"path":"/api"}],"metadata":{"sensitive_paths":true},"response_time_ms":50,"timestamp":"2026-01-01T12:00:00Z","error":""}
